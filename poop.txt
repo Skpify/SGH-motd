@@ -1,0 +1,4 @@
+			  <color=cyan>WELCOME TO SKY'S GORILLA HORROR</color>
+						<color=purple>WHATS ADDED?</color>
+						<color=blue>+</color> NEW GAME
+						<color=red>-</color> OLD GAME
