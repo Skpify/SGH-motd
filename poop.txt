@@ -1,4 +1,4 @@
 			  <color=cyan>WELCOME TO SKY'S GORILLA HORROR</color>
 						<color=purple>WHATS ADDED?</color>
-						<color=blue>+</color> NEW GAME
-						<color=red>-</color> OLD GAME
+						<color=blue>+</color> FIXED SOME BUGS
+						<color=red>-</color> REMOVED SILVER HAT FROM CITY
